@@ -1,0 +1,20 @@
+   USE CASE
+--Authentification;==>
+--Gestion des collaborateurs==>Administrateur
+--Gestion des responsabilités scientifiques==>Responsable Scientifique
+--Gérer la rémunération d'un scientifique [ Salaire initial; Mise à jour annuelle du Salaire; Evaluation de la collaboration ==> Stabilisation du salaire]==>Administration ou contabilité
+--Promouvoir une nouvelle molécule==>COLLABORATEUR  COMMERCIAL
+--Soumettre une note de frais==>COLLABORATEUR COMMERCIAL
+--Commission suivant l'ancienneté d'un collaborateur{Vérifier l'ancienneté]==>Comptabilité
+--Gérer les accords avec les hôtels/restaurants==>Direction;
+--Consulter les hôtels partenaires==>Collaborateur commercial
+--Tester une molécule sur le terrain==> Medecin collaborateur;
+--Intervenir dans un congrès scientifique==>Medecin collaborateur;
+--Demander une prime d'intervention==>Medecin collaborateur;
+--Accepter un poste de responsable scientifique d'une unité==>Collaborateur Scientifique
+--Consulter les unités de recherche==>Collaborateur Scientifique
+--Gérer les projets scientifiques==>Collaborateur Scientifique 
+--Désigner un responsable scientifique{Affecter un scientifique à une unité ; affecter un scientifique à plusieurs unités distinctes}==>Responsable Scientifique
+--Confirmer une réservation ou un partenariat==> Partenariat externe;
+--Mettre à jour les informations de l'établissemment==>Partenariat externe;
+--Consulter les tarifs préférentiels ==>partenariat externes

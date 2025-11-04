@@ -1,0 +1,83 @@
+les Utilisateurs de Laboratoire pharmaceutique SnTLabo:
+
+RECENSEMENT DES ACTEURS{
+
+Utilisateurs Principaux: 
+
+1-Administrateurs
+2-Responsable Scientifiques
+3-Collaborateur commerciaux
+4-comptabilité
+
+Utilisateur Secondaire
+
+5-Collaborateur scientifique
+6-Collaborateur médecins
+7-Direction
+8-Partenaires Externes(hotels/restaurant)
+}
+
+CAS D'UTILISATION{
+ --AUTHENTIFICATION
+{I-1-Ajouter un collaborateur
+II-1-Modifier renseignement d'un collaborateur 
+III-1-Supprimer un collaborateur
+IV-1-Afficher les coordonnées d'un collaborateur
+} => Gestion des collaborateurs
+{V-2-Affecter un scientifique à une unité
+VI-2-Nommer un responsable d'unité
+}=>Gestion des responsabilités scientifiques
+
+VII-2-consulter les scientifiques par region/unitaire
+
+{VIII-3-Saisir une note de frais
+IX-3-calculer la commission d'un commercial
+}=> Saisie de note de fraie et calcul de commission commercial
+X-3-valider le remboursement des frais
+
+XI-1-Attribuer une prime d'intervention
+
+{XII4-calculer le salaire d'un scientifique
+XIII-4-calculer le salaire d'un commercial
+}=>calcul des rémunérations Scientifiques et commerciales
+XIV-4-Générer un bilan financier mensuel
+
+XV-7-Lister les collaborateurs par catégorie/région
+XVI-7-Consulter l'ancienneté des collaborateurs
+{
+XVII-5-Gérer les projets scientifiques
+XVIII-5-Consulter les unités de recherche
+}=>Gestion des Projets et Unités de recherche
+{
+XIX-5-Suivre l'ancienneté et l'échelon salarial
+XX-5-Historiser les responsabilités
+}=>Historique des Carrières et Rémunérations 
+{
+XXI-6-Suivre les contributions aux essais clinique
+XXII-6-Générer un rapport d'intervention
+}=>
+XXIII-8-Gérer les partenariats avec les hôtels/restaurants
+XXIV-8-Utiliser un tarif préférenciel pour une note de frais 
+XXV-8-Mettre à jour les tarifs partenaires
+XXVI-3-Organiser un congrés
+XXVII-3-Note de frais
+}
+
+CLASSES{
+-Collaborateur
+-Employé
+-Scientifique
+-Commerciaux
+-direction
+-Partenaire externe
+-Administrateur
+-Responsables Scientifiques
+}
+
+
+Puis qu'on maintenant les acteurs;les cas utilisations et les classes ; alors on va faire les diagrammes :
+===> Diagramme de contexte
+===> Diagramme de use case
+===> Diagramme de cas d'utilisation UML en documentant les uses case
+===> Diagramme de classes UML
+===> Diagramme de classes persistantes UML
